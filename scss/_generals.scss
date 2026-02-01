@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    font-family:"Work-sans",sans-serif;
+    font-family: "space mono",monospace;
+    padding: 20px 60px;
+    background-color:$clr-body;
+}
+
+.div{
+    max-width: 1110px;
+    margin: 0 auto;
+
+
+}

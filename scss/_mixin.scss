@@ -1,0 +1,20 @@
+@mixin textstyle($fw, $fs, $line-height, $text-alighn, ) {
+    display: flex;
+    font-weight: $fw;
+    font-size: $fs;
+    line-height: $line-height;
+    text-align: $alighn;
+}
+
+@mixin buttonstyle($bgcolor){
+    display: flex;
+    justify-content: space-between;
+    background-color:$bgcolor;
+    border: 2px solid $clr-purple;
+    transition: all 0.3s;
+    border-radius:20xp;
+    padding: 30px;
+    gap: 12px;
+    width: 152px;
+
+}

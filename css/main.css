@@ -1,0 +1,31 @@
+:root{
+    --clr-body:#2B2B2B;
+    --clr-bg-grey:#3B3B3B;
+    --clr-purple:#A259FF;
+}
+
+
+body{
+    background-color: var(--clr-body);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+}
+.header_left-part {
+}
+.header_right-part {
+}
+.header_nav-wrapper {
+}
+.header_navbar {
+}
+.navbar {
+}
+.navbar_link {
+}
+.navbar_btn {
+}
